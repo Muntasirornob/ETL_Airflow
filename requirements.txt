@@ -1,0 +1,7 @@
+pandas
+pyarrow
+fastparquet
+psycopg2-binary
+python-dotenv
+requests
+sqlalchemy
